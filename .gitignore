@@ -2,3 +2,5 @@
 venv/
 .venv/
 __pycache__/
+chat.db
+test.db
